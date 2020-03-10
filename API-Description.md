@@ -75,6 +75,7 @@ None
 | -------------- | ------ | ----------- |
 | bill_id | integer | unique identifier for this bill |
 | timestamp | unix epoch timestamp | time of bill creation |
+| message (optional) | string | error message if applicable (e.g. not signed in) |
 | name | string | user-defined name of this bill (e.g. maccas run) |
 | payments | list of payment JSONs | each individual payment that makes up this bill, format described below |
 | total | float | the value of the entire bill |
